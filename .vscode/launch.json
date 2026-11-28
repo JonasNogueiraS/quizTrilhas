@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "quiz_trilhas",
+      "type": "dart",
+      "request": "launch",
+      "program": "bin/quiz_trilhas.dart",
+      "console": "terminal"
+    }
+  ]
+}
