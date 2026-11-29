@@ -18,7 +18,7 @@ Quiz de terminal sobre videogames: consoles, personagens e história dos games. 
 ```text
 quiz_trilhas/
 ├── bin/
-│   └── quiz_games.dart    # programa principal: fluxo do jogo
+│   └── quiz_trilhas.dart    # programa principal: fluxo do jogo
 ├── lib/
 │   └── perguntas.dart     # classe Pergunta e a lista de perguntas
 ├── pubspec.yaml
